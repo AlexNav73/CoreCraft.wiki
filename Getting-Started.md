@@ -1,7 +1,3 @@
-## 🚀 Getting Started
-
-> To see the examples, go to the [examples](https://github.com/AlexNav73/Navitski.Crystalized/tree/master/examples/Example) folder.
-
 To get started, you need to add references to the libraries.
 
 ```
@@ -176,7 +172,7 @@ Entity [MyEntity { Id = 262485ee-3426-4da6-96d5-f65976e7fe9e }] has been Added.
    New data: MyEntityProperties { MyProperty = test }
 ```
 
-### Store data in the SQLite database
+## 💾 Store data in the SQLite database
 
 To store model data in the SQLite database, you can use the `Navitski.Crystalized.Model.Storage.Sqlite` package.
 
